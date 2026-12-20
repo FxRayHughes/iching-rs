@@ -1,0 +1,9 @@
+[package]
+name = "iching-rs"
+version = "0.1.0"
+edition = "2024"
+description = "周易六十四卦 · The Book of Changes in Rust, in Chinese and English"
+repository = "https://github.com/FxRayHughes/iching-rs"
+publish = false
+
+[dependencies]
